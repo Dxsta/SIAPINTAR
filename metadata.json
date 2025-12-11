@@ -1,0 +1,5 @@
+{
+  "name": "SIA Terintegrasi (Sistem Agen)",
+  "description": "Sistem Informasi Akuntansi berbasis web dengan simulasi siklus pendapatan, pengeluaran (3-way match), dan pelaporan cerdas menggunakan Gemini AI.",
+  "requestFramePermissions": []
+}
